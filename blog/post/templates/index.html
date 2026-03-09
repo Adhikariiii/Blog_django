@@ -1,0 +1,26 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to the blog</title>
+
+    <link rel="stylesheet" href="{% static 'index.css' %}" />
+  </head>
+
+  <body>
+    <h1>Here are your posts</h1>
+    <div class="container">
+      {% for post in posts reversed %}
+      <a href="../../post/{{post.id}}" style="text-decoration: none">
+        <div class="post">
+          <h4>{{post.title}}</h4>
+          <p>{{post.body|truncatewords:20}}</p>
+          <i>{{post.date}}</i>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </body>
+</html>

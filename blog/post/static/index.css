@@ -1,0 +1,67 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+  min-height: 100vh;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-top: 50px;
+  color: #2c3e50;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+/* Main container */
+.container {
+  width: 70%;
+  margin: 50px auto;
+}
+
+/* Blog Post Card */
+.post {
+  background: white;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 6px solid #6c63ff;
+}
+
+/* Hover effect */
+.post:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Post title */
+.post h4 {
+  font-size: 24px;
+  color: #34495e;
+  margin-bottom: 12px;
+}
+
+/* Post body */
+.post p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* Post date */
+.post i {
+  color: #888;
+  font-size: 14px;
+}
